@@ -15,10 +15,9 @@ namespace SupportDesk_API.Controllers
 
         private readonly SupportContext _db;
 
-        public AuthController(SameSiteMode db)
+        public AuthController(SupportContext db)
         {
            _db = db;
         }
-
     }
 }
