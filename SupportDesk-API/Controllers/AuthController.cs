@@ -12,7 +12,13 @@ namespace SupportDesk_API.Controllers
     [Route("api/[controller]")]
     public class AuthController : ControllerBase
     {
+
         private readonly SupportContext _db;
+
+        public AuthController(SameSiteMode db)
+        {
+           _db = db;
+        }
 
     }
 }
